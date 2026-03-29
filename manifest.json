@@ -1,0 +1,10 @@
+{
+  "id": "excel-automation",
+  "name": "Excel (AppleScript)",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Control Microsoft Excel via AppleScript on macOS. Create, read, edit workbooks and sheets.",
+  "author": "Clawork Team",
+  "platforms": ["darwin"],
+  "skills": ["skills/excel-skill"]
+}
